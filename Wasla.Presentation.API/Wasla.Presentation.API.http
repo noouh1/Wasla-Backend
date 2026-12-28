@@ -1,0 +1,6 @@
+@Wasla.Presentation.API_HostAddress = http://localhost:5065
+
+GET {{Wasla.Presentation.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
