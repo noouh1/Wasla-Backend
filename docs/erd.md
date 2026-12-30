@@ -1,4 +1,5 @@
-﻿erDiagram
+﻿```mermaid
+erDiagram
 CUSTOMER ||--o{ SHIPMENT : places
 SHIPMENT ||--o{ SHIPMENT_STATUS_HISTORY : has
 
@@ -18,3 +19,4 @@ SHIPMENT ||--o{ SHIPMENT_STATUS_HISTORY : has
         string Status
         datetime ChangedAt
     }
+```
